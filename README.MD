@@ -1,8 +1,5 @@
 # Classificador de Gravidade da Asma
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Asthma_Reliever_Inhaler.svg/1200px-Asthma_Reliever_Inhaler.svg.png" alt="Asma" width="150"/>
-</p>
 
 ## Sobre o Projeto
 
